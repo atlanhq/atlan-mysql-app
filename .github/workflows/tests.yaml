@@ -190,7 +190,7 @@ jobs:
       # demonstration of the hook (used intentionally to exercise the pattern).
 
       # Review test-paths and pytest-args before committing; defaults auto-discover.
-      application-sdk-ref: ${{ inputs.application_sdk_ref }}
+      application-sdk-ref: ${{ inputs.application_sdk_ref || 'FND-5677' }}
       distinct-id: ${{ inputs.distinct_id }}
       run-e2e: ${{ inputs.run_e2e }}
       head-sha: ${{ inputs.head_sha }}
