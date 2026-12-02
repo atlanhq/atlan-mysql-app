@@ -1,5 +1,28 @@
 # Changelog
 
+## v2.4.10 (December 01, 2026)
+
+Full Changelog: https://github.com/atlanhq/atlan-mysql-app/compare/v2.4.9...v2.4.10
+
+### Chores
+
+- lock file maintenance (#1074) (by @atlan-app-fleet[bot] in [d922dcb](https://github.com/atlanhq/atlan-mysql-app/commit/d922dcb))
+- lock file maintenance (#1076) (by @atlan-app-fleet[bot] in [cae1023](https://github.com/atlanhq/atlan-mysql-app/commit/cae1023))
+- lock file maintenance (#1078) (by @atlan-app-fleet[bot] in [f96fe7d](https://github.com/atlanhq/atlan-mysql-app/commit/f96fe7d))
+- update atlan framework dependencies (#1079) (by @atlan-app-fleet[bot] in [710b2de](https://github.com/atlanhq/atlan-mysql-app/commit/710b2de))
+- lock file maintenance (#1081) (by @atlan-app-fleet[bot] in [30bcc51](https://github.com/atlanhq/atlan-mysql-app/commit/30bcc51))
+- lock file maintenance (#1082) (by @atlan-app-fleet[bot] in [7eeea12](https://github.com/atlanhq/atlan-mysql-app/commit/7eeea12))
+- lock file maintenance (#1083) (by @atlan-app-fleet[bot] in [42dbc6f](https://github.com/atlanhq/atlan-mysql-app/commit/42dbc6f))
+- lock file maintenance (#1084) (by @atlan-app-fleet[bot] in [ddb50db](https://github.com/atlanhq/atlan-mysql-app/commit/ddb50db))
+- lock file maintenance (#1085) (by @atlan-app-fleet[bot] in [3c7f5d1](https://github.com/atlanhq/atlan-mysql-app/commit/3c7f5d1))
+- lock file maintenance (#1088) (by @atlan-app-fleet[bot] in [acb95eb](https://github.com/atlanhq/atlan-mysql-app/commit/acb95eb))
+- lock file maintenance (#1089) (by @atlan-app-fleet[bot] in [63c84b4](https://github.com/atlanhq/atlan-mysql-app/commit/63c84b4))
+- lock file maintenance (#1091) (by @atlan-app-fleet[bot] in [b05ed9f](https://github.com/atlanhq/atlan-mysql-app/commit/b05ed9f))
+- update dependency app-contract-toolkit to v0.40.0 (#1090) (by @atlan-app-fleet[bot] in [8053b88](https://github.com/atlanhq/atlan-mysql-app/commit/8053b88))
+- update atlan framework dependencies (#1092) (by @atlan-app-fleet[bot] in [a52c6e0](https://github.com/atlanhq/atlan-mysql-app/commit/a52c6e0))
+- lock file maintenance (#1095) (by @atlan-app-fleet[bot] in [76b5669](https://github.com/atlanhq/atlan-mysql-app/commit/76b5669))
+
+
 ## v2.4.9 (November 25, 2026)
 
 Full Changelog: https://github.com/atlanhq/atlan-mysql-app/compare/v2.4.8...v2.4.9
