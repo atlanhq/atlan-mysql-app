@@ -72,7 +72,7 @@ wheels = [
 
 [[package]]
 name = "atlan-application-sdk"
-version = "3.62.0"
+version = "3.63.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "atlan-application-sdk-api" },
@@ -106,9 +106,9 @@ dependencies = [
     { name = "typing-extensions" },
     { name = "uvicorn", extra = ["standard"] },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/54/41/51f9c48c5019a4e816b36c78dc5bf778fb01904edbc2f28c10e60935e174/atlan_application_sdk-3.62.0.tar.gz", hash = "sha256:d59cf99b352165d7ea5e6f4fd22c971fc2a26d277f2d1255414cfc7b172a6287", size = 13290592, upload-time = "2026-12-02T15:51:46.252Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/0d/3f/cdba3465496a715699acd2c54c243e1f20da15af18b62f2144f0a3a556e1/atlan_application_sdk-3.63.0.tar.gz", hash = "sha256:9b9b94974c33201f4baba51e2f07b37a714d701a6c75af228e00f219d7734104", size = 13346487, upload-time = "2026-12-04T14:19:16.081Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/30/f3/9b91f3768b01e4120fa535e9b7c3037ea71d939984460ef3d270e4f77ae9/atlan_application_sdk-3.62.0-py3-none-any.whl", hash = "sha256:e232b320a7faed6ae66383525b3f3fa68cb97c288c890b02108b0530fd69560d", size = 2002857, upload-time = "2026-12-02T15:51:44.343Z" },
+    { url = "https://files.pythonhosted.org/packages/f2/dc/b92ce93d5c44a98de48724bebc40231a54411adcb675de2ac25e01a717ef/atlan_application_sdk-3.63.0-py3-none-any.whl", hash = "sha256:38ff5e3dc38e309a2959d37296a65264b85d9df84d6415ed0398f566a41cd319", size = 2026373, upload-time = "2026-12-04T14:19:13.895Z" },
 ]
 
 [package.optional-dependencies]
@@ -132,7 +132,7 @@ workflows = [
 
 [[package]]
 name = "atlan-application-sdk-api"
-version = "3.62.0"
+version = "3.63.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "certifi" },
@@ -143,14 +143,14 @@ dependencies = [
     { name = "python-multipart" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/09/3d/f1cf7442b623ce8ec4a8ae5761dad770e0621c275c9ec371de1d236bc836/atlan_application_sdk_api-3.62.0.tar.gz", hash = "sha256:859fa041e0496d4a7aeb1e98673f9a2c00bf4a8388d4abbc9e346a24916a8235", size = 475131, upload-time = "2026-12-02T15:51:38.034Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c7/dc/68981a8b013ff05bfa739d164fdb1da197665bd0da88204c03fe3e321cfe/atlan_application_sdk_api-3.63.0.tar.gz", hash = "sha256:b617a6ef58fb05347372e27effdf14432caabfa4de3f6b1abd1630b307b1df8e", size = 484532, upload-time = "2026-12-04T14:19:07.342Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/a7/4f/da4bd867e90122e529a110cfc51e34a8fdbeb5505fd8fdb87ca526c7c0e8/atlan_application_sdk_api-3.62.0-py3-none-any.whl", hash = "sha256:f710d8e122c37d8f83dc397a1899f4eb4d67e8a375af1d5c8542d4b54737a5c3", size = 534731, upload-time = "2026-12-02T15:51:36.991Z" },
+    { url = "https://files.pythonhosted.org/packages/6d/ae/5956745432571a4d1249d4064de96d24e803ffaebb79bec2ef8087e0c38c/atlan_application_sdk_api-3.63.0-py3-none-any.whl", hash = "sha256:a1f411c9abca6e8d0b05977a5d262377684d8f3ad909d3569a0d16aea6fcb865", size = 544821, upload-time = "2026-12-04T14:19:06.194Z" },
 ]
 
 [[package]]
 name = "atlan-application-sdk-conformance"
-version = "0.64.0"
+version = "0.65.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "jinja2" },
@@ -158,9 +158,9 @@ dependencies = [
     { name = "packaging" },
     { name = "pydantic" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/2e/e6/81e8c4688ebae4a434d288b0294ebe2477652147ecb3f3729dc02c169d33/atlan_application_sdk_conformance-0.64.0.tar.gz", hash = "sha256:ffb4882b92a7723204b603feb0875fa9ccccf908d2d0ef83fa5b484fb1f8d8fc", size = 2648347, upload-time = "2026-12-02T15:53:56.568Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c4/5f/cc9c340ebad83a134cfc3791d805d53eacd26f80cd3a40c9a70321c0c1d1/atlan_application_sdk_conformance-0.65.0.tar.gz", hash = "sha256:b7c9dee377a6c89cc05d6edee680c729773930bccd8b5e6f4c9cc89b8b34dd04", size = 2663736, upload-time = "2026-12-04T14:19:49.084Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/0b/1f/cca9c137a333f7c9d6822937d9ef595d63c5c0a56f5a2f0f179f78784dab/atlan_application_sdk_conformance-0.64.0-py3-none-any.whl", hash = "sha256:8d3d83ebaea1fb9d5c4bd8cb50de7df7c1c2ebb8ea5c4cbcc3ef8b5b238c22f7", size = 2487189, upload-time = "2026-12-02T15:53:54.935Z" },
+    { url = "https://files.pythonhosted.org/packages/4e/ff/e0be87e317ab74bc59086e2d3758c317710bf7d9dbd5eca1c824684e605f/atlan_application_sdk_conformance-0.65.0-py3-none-any.whl", hash = "sha256:1ee63df961ab40c1618a0e3a9f75f168382367e1498c5a0a43d5a2bafe5906d7", size = 2500454, upload-time = "2026-12-04T14:19:47.479Z" },
 ]
 
 [[package]]
@@ -230,15 +230,15 @@ wheels = [
 
 [[package]]
 name = "authlib"
-version = "1.9.10"
+version = "1.9.11"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cryptography" },
     { name = "joserfc" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/a9/7c/e1963d10d1d7203ca913a20e377893ec27489db27f5115f25ff50ef7b5bd/authlib-1.9.10.tar.gz", hash = "sha256:f7453c4a3f5975f94cc55223c4d48ff9c7d8d3b4e3d727ed2549edaeb9b85d50", size = 184323, upload-time = "2026-11-20T09:31:59.097Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/fe/90/66bac4268b50e1c8add4ee9a3173aaf978d211c882db059feaa3cb3d7f3b/authlib-1.9.11.tar.gz", hash = "sha256:be5949a75d1b6c561098f2d4c79bba58ccfd162efdf94848331378c75de99636", size = 184519, upload-time = "2026-12-02T15:18:09.582Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b9/93/a93953ac475b32552eed564d40632ff0ce1db4241a52d9cdcb16ae0480b7/authlib-1.9.10-py2.py3-none-any.whl", hash = "sha256:c62d10e1b23945c6d4c578a16170bfefe4879bd23d4be62edea494993dce70aa", size = 267693, upload-time = "2026-11-20T09:31:57.716Z" },
+    { url = "https://files.pythonhosted.org/packages/fc/76/ed78e62e0a85214b7f951c68491125581d6eca945c868e78f7e08e6ef5f8/authlib-1.9.11-py2.py3-none-any.whl", hash = "sha256:d1948a155562ffe4090ff68f3475d1708f141fc3774ae7d45ccfb3fdaa8fa5b0", size = 267900, upload-time = "2026-12-02T15:18:08.333Z" },
 ]
 
 [[package]]
@@ -1146,7 +1146,7 @@ wheels = [
 
 [[package]]
 name = "httpx"
-version = "0.28.1"
+version = "0.29.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "anyio" },
@@ -1154,9 +1154,9 @@ dependencies = [
     { name = "httpcore" },
     { name = "idna" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/b1/df/48c586a5fe32a0f01324ee087459e112ebb7224f646c0b5023f5e79e9956/httpx-0.28.1.tar.gz", hash = "sha256:75e98c5f16b0f35b567856f597f06ff2270a374470a5c2392242528e3e3e42fc", size = 141406, upload-time = "2024-12-06T15:37:23.222Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/9a/d5/b4d2c4d397b7c0222635cd069098f232fb5cba31f6749e77b339e263b52c/httpx-0.29.0.tar.gz", hash = "sha256:700928ee6c1f4213795e67c47eba8f8553639069fea89199f71d654e38edc593", size = 141642, upload-time = "2026-11-26T15:58:37.028Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/2a/39/e50c7c3a983047577ee07d2a9e53faf5a69493943ec3f6a384bdc792deb2/httpx-0.28.1-py3-none-any.whl", hash = "sha256:d909fcccc110f8c7faf814ca82a9a4d816bc5a6dbfea25d6591d6985b8ba59ad", size = 73517, upload-time = "2024-12-06T15:37:21.509Z" },
+    { url = "https://files.pythonhosted.org/packages/82/c6/dddba524648da23345e446e6413530474e19e44122dba752d34ae7c4ae57/httpx-0.29.0-py3-none-any.whl", hash = "sha256:6734dcf742ced6e8018e45d3f9f7728975b6b3e1085a24f3e2c056069d858bd1", size = 73532, upload-time = "2026-11-26T15:58:35.703Z" },
 ]
 
 [[package]]
@@ -2250,7 +2250,7 @@ wheels = [
 
 [[package]]
 name = "pyatlan"
-version = "11.9.0"
+version = "11.10.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "authlib" },
@@ -2266,9 +2266,9 @@ dependencies = [
     { name = "pyyaml" },
     { name = "tenacity" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/03/1e/a2b3cf685bdb6a1a56223018b188bf5796ec0f4976523da78411bfd3735e/pyatlan-11.9.0.tar.gz", hash = "sha256:540755250604ecea6240440e73f9b592b345b18120d32bf2b5ca6daac34f1588", size = 4322893, upload-time = "2026-11-27T05:42:46.031Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/2f/22/dbf1f451c073f7b0d3823289c61247b78baf7e92643e35a2c320bf5a04da/pyatlan-11.10.0.tar.gz", hash = "sha256:80d5e9af5a4abaec52e059a2787203dcebbc6543c8f00a247e8ae872c50d7b65", size = 4324241, upload-time = "2026-12-04T11:30:27.41Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/da/7c/cf6cd9268a72b24335921e4d47c3fecf6ccf2022aab608f15c2426ea3899/pyatlan-11.9.0-py3-none-any.whl", hash = "sha256:d26ec0c8e38b3289c9811c1d183f198a749a3ec254542b3d2795916e9c3bceae", size = 6307806, upload-time = "2026-11-27T05:42:43.278Z" },
+    { url = "https://files.pythonhosted.org/packages/7a/f7/a4907302f64c2e59486c19be191742f333530ed56f20133be83fd3dd0680/pyatlan-11.10.0-py3-none-any.whl", hash = "sha256:3467f0223a5124ee6eab03d00ab7a0e75fc2d7edbd85ac289e9a8f522bd6df02", size = 6308785, upload-time = "2026-12-04T11:30:25.491Z" },
 ]
 
 [[package]]
