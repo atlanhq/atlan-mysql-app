@@ -12,11 +12,9 @@ icon = "https://www.mysql.com/common/logos/mysql-logo.svg"
 appId = "019c4c4b-8468-7e42-b0d6-eada59da2da1"
 credentialConnectorType = "jdbc"
 selfDeployedRuntime = true
-// Keep the `entrypoints:` block out of atlan.yaml (formerly
-// `emitEntrypoints = false`, which toolkit 1.0.0 removes).
-atlanYamlOverrides {
-  ["entrypoints"] = null
-}
+// The toolkit generates atlan.yaml's `entrypoints:` block. The marketplace
+// tile is controlled only by `packageId` (its ID; default `@atlan/mysql`,
+// tile `atlan-mysql`) and `marketplaceCard` (visibility; default shown).
 
 // The workflow reads the SDK-level credential_ref / credential_guid fields.
 // Avoid generating an unused mysql_credential alias.
