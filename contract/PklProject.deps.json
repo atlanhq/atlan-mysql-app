@@ -3,9 +3,9 @@
   "resolvedDependencies": {
     "package://atlanhq.github.io/application-sdk/contracts/app-contract-toolkit@0": {
       "type": "remote",
-      "uri": "projectpackage://atlanhq.github.io/application-sdk/contracts/app-contract-toolkit@0.40.0",
+      "uri": "projectpackage://atlanhq.github.io/application-sdk/contracts/app-contract-toolkit@0.41.0",
       "checksums": {
-        "sha256": "deae2873a49c091a8dbdea61af983f1db4b3adc44c9b953d146a2aa4bdf1e794"
+        "sha256": "38957d4780d0c5ba209cd150d513ee44d57a6358535b7debe327e4f57afc3939"
       }
     }
   }
