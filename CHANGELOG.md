@@ -1,5 +1,35 @@
 # Changelog
 
+## v2.4.11 (December 08, 2026)
+
+Full Changelog: https://github.com/atlanhq/atlan-mysql-app/compare/v2.4.10...v2.4.11
+
+### Refactoring
+
+- drop deprecated emitEntrypoints and take the generated entrypoints block [FND-5557] (#1087) (by @vaibhavatlan in [5583b5c](https://github.com/atlanhq/atlan-mysql-app/commit/5583b5c))
+
+### Chores
+
+- update atlan framework dependencies (#1096) (by @atlan-app-fleet[bot] in [2c3bc34](https://github.com/atlanhq/atlan-mysql-app/commit/2c3bc34))
+- lock file maintenance (#1099) (by @atlan-app-fleet[bot] in [bcec72f](https://github.com/atlanhq/atlan-mysql-app/commit/bcec72f))
+- lock file maintenance (#1100) (by @atlan-app-fleet[bot] in [399ba9f](https://github.com/atlanhq/atlan-mysql-app/commit/399ba9f))
+- lock file maintenance (#1101) (by @atlan-app-fleet[bot] in [92ed7c0](https://github.com/atlanhq/atlan-mysql-app/commit/92ed7c0))
+- lock file maintenance (#1102) (by @atlan-app-fleet[bot] in [502bc41](https://github.com/atlanhq/atlan-mysql-app/commit/502bc41))
+- lock file maintenance (#1103) (by @atlan-app-fleet[bot] in [53f572c](https://github.com/atlanhq/atlan-mysql-app/commit/53f572c))
+- update atlan framework dependencies (#1104) (by @atlan-app-fleet[bot] in [a63a18c](https://github.com/atlanhq/atlan-mysql-app/commit/a63a18c))
+- lock file maintenance (#1105) (by @atlan-app-fleet[bot] in [606b351](https://github.com/atlanhq/atlan-mysql-app/commit/606b351))
+- lock file maintenance (#1106) (by @atlan-app-fleet[bot] in [53925b0](https://github.com/atlanhq/atlan-mysql-app/commit/53925b0))
+- lock file maintenance (#1107) (by @atlan-app-fleet[bot] in [ab55624](https://github.com/atlanhq/atlan-mysql-app/commit/ab55624))
+- lock file maintenance (#1108) (by @atlan-app-fleet[bot] in [910d341](https://github.com/atlanhq/atlan-mysql-app/commit/910d341))
+- update atlan framework dependencies (#1109) (by @atlan-app-fleet[bot] in [7437c9d](https://github.com/atlanhq/atlan-mysql-app/commit/7437c9d))
+- lock file maintenance (#1110) (by @atlan-app-fleet[bot] in [cd6333c](https://github.com/atlanhq/atlan-mysql-app/commit/cd6333c))
+- lock file maintenance (#1112) (by @atlan-app-fleet[bot] in [ed7253d](https://github.com/atlanhq/atlan-mysql-app/commit/ed7253d))
+- lock file maintenance (#1113) (by @atlan-app-fleet[bot] in [fbd39cd](https://github.com/atlanhq/atlan-mysql-app/commit/fbd39cd))
+- lock file maintenance (#1115) (by @atlan-app-fleet[bot] in [46b9436](https://github.com/atlanhq/atlan-mysql-app/commit/46b9436))
+- update dependency app-contract-toolkit to v0.41.0 (#1114) (by @atlan-app-fleet[bot] in [096412b](https://github.com/atlanhq/atlan-mysql-app/commit/096412b))
+- lock file maintenance (#1116) (by @atlan-app-fleet[bot] in [e03cd41](https://github.com/atlanhq/atlan-mysql-app/commit/e03cd41))
+
+
 ## v2.4.10 (December 01, 2026)
 
 Full Changelog: https://github.com/atlanhq/atlan-mysql-app/compare/v2.4.9...v2.4.10
