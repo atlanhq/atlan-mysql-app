@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "resolvedDependencies": {
-    "package://atlanhq.github.io/application-sdk/contracts/app-contract-toolkit@0": {
+    "package://atlanhq.github.io/application-sdk/contracts/app-contract-toolkit@1": {
       "type": "remote",
-      "uri": "projectpackage://atlanhq.github.io/application-sdk/contracts/app-contract-toolkit@0.41.0",
+      "uri": "projectpackage://atlanhq.github.io/application-sdk/contracts/app-contract-toolkit@1.0.0",
       "checksums": {
-        "sha256": "38957d4780d0c5ba209cd150d513ee44d57a6358535b7debe327e4f57afc3939"
+        "sha256": "1b1b63bfbcf77e01a1405edb260ab803cdeb18e868e4abd062e7ef60834bad78"
       }
     }
   }
