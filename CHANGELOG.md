@@ -1,5 +1,19 @@
 # Changelog
 
+## v2.4.12 (December 12, 2026)
+
+Full Changelog: https://github.com/atlanhq/atlan-mysql-app/compare/v2.4.11...v2.4.12
+
+### Chores
+
+- update atlan framework dependencies (#1117) (by @atlan-app-fleet[bot] in [e0d65e1](https://github.com/atlanhq/atlan-mysql-app/commit/e0d65e1))
+- update dependency app-contract-toolkit to v1 (#1119) (by @atlan-app-fleet[bot] in [52af5e7](https://github.com/atlanhq/atlan-mysql-app/commit/52af5e7))
+- lock file maintenance (#1120) (by @atlan-app-fleet[bot] in [637657e](https://github.com/atlanhq/atlan-mysql-app/commit/637657e))
+- lock file maintenance (#1121) (by @atlan-app-fleet[bot] in [425fe76](https://github.com/atlanhq/atlan-mysql-app/commit/425fe76))
+- lock file maintenance (#1122) (by @atlan-app-fleet[bot] in [36d6809](https://github.com/atlanhq/atlan-mysql-app/commit/36d6809))
+- lock file maintenance (#1123) (by @atlan-app-fleet[bot] in [0f273d1](https://github.com/atlanhq/atlan-mysql-app/commit/0f273d1))
+
+
 ## v2.4.11 (December 08, 2026)
 
 Full Changelog: https://github.com/atlanhq/atlan-mysql-app/compare/v2.4.10...v2.4.11
