@@ -158,5 +158,14 @@
         "start_to_close_timeout_seconds": 259200
       }
     }
+  },
+  "names": {
+    "app": "mysql",
+    "registered_app_name": "mysql",
+    "step_name": "mysql",
+    "workflow_type": "mysql",
+    "task_queue_prefix": "atlan-mysql",
+    "connector_config_name": "atlan-connectors-mysql",
+    "persistent_name": "mysql"
   }
 }
