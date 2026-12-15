@@ -9,6 +9,14 @@ icon_url: https://www.mysql.com/common/logos/mysql-logo.svg
 visibility: public
 build_tag: v1
 self_deployed_runtime: true
+names:
+  app: mysql
+  registered_app_name: mysql
+  step_name: mysql
+  workflow_type: mysql
+  task_queue_prefix: atlan-mysql
+  connector_config_name: atlan-connectors-mysql
+  persistent_name: mysql
 entrypoints:
 - name: mysql
   display_name: MySQL Assets
