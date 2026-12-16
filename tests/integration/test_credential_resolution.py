@@ -6,7 +6,7 @@ to turn an ``agent_json`` spec into a flat credential dict:
 1. **secret-path / JSON-string bundle** (``nestedSeparator=":" Dapr`` mode) —
    ``DaprCredentialVault`` or any ``SecretStore`` whose ``get()`` returns a
    JSON-encoded string.  ``_fetch_bundle`` must parse it via
-   ``orjson.loads(raw)``.  This was previously exercised only by the SDR
+   ``msgspec.json.decode(raw)``.  This was previously exercised only by the SDR
    pipeline (``make-secrets.py`` + ``nestedSeparator=":" Dapr`` component),
    which has been removed.
 
@@ -130,7 +130,7 @@ _SINGLE_KEY_SPEC = json.dumps({
 
 
 class TestSecretPathJsonStringBundle:
-    """Exercises the orjson.loads(raw) branch in _fetch_bundle.
+    """Exercises the msgspec.json.decode(raw) branch in _fetch_bundle.
 
     This is the path exercised in production when Dapr's local.file
     secretstore is configured with nestedSeparator=":".

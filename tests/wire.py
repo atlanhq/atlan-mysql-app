@@ -18,7 +18,7 @@ from __future__ import annotations
 
 from typing import Any
 
-import orjson
+import msgspec
 from application_sdk.common.asset_serialization import entity_bytes
 
 
@@ -31,7 +31,7 @@ def wire(asset: Any, *, connection_name: str = "") -> dict[str, Any]:
             exactly as ``_transform_entity`` does with the connection's display
             name. Empty (the default) skips the injection.
     """
-    return orjson.loads(entity_bytes(asset, connection_name=connection_name))
+    return msgspec.json.decode(entity_bytes(asset, connection_name=connection_name))
 
 
 def rels_of(entity: dict[str, Any]) -> dict[str, Any]:
