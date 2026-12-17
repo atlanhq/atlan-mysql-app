@@ -18,7 +18,7 @@ Reference: tests/integration/fixtures/parity_spec.json
 
 from __future__ import annotations
 
-import json
+import msgspec
 import math
 from pathlib import Path
 from typing import Any
@@ -49,7 +49,7 @@ def _sanitize_for_json(obj: Any) -> Any:
     return obj
 
 
-SHAPE_SPEC = json.loads(
+SHAPE_SPEC = msgspec.json.decode(
     (
         Path(__file__).parent.parent / "integration" / "fixtures" / "parity_spec.json"
     ).read_text()
@@ -537,10 +537,10 @@ class TestJsonSerialization:
         entity = wire(app.map_column(record, CONNECTION_QN))
         # SDK sanitizes NaN before writing — simulate that here
         sanitized = _sanitize_for_json(entity)
-        serialized = json.dumps(sanitized)
+        serialized = msgspec.json.encode(sanitized).decode()
         assert "NaN" not in serialized, "NaN found in JSON output"
         assert "Infinity" not in serialized, "Infinity found in JSON output"
-        parsed = json.loads(serialized)
+        parsed = msgspec.json.decode(serialized)
         assert parsed["typeName"] == "Column"
 
     def test_column_with_inf_values_produces_valid_json(self, app):
@@ -555,7 +555,7 @@ class TestJsonSerialization:
         }
         entity = wire(app.map_column(record, CONNECTION_QN))
         sanitized = _sanitize_for_json(entity)
-        serialized = json.dumps(sanitized)
+        serialized = msgspec.json.encode(sanitized).decode()
         assert "Infinity" not in serialized
 
     def test_table_with_nan_size_produces_valid_json(self, app):
@@ -569,7 +569,7 @@ class TestJsonSerialization:
         }
         entity = wire(app.map_table(record, CONNECTION_QN))
         sanitized = _sanitize_for_json(entity)
-        serialized = json.dumps(sanitized)
+        serialized = msgspec.json.encode(sanitized).decode()
         assert "NaN" not in serialized
 
 
