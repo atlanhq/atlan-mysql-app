@@ -6,7 +6,7 @@ to turn an ``agent_json`` spec into a flat credential dict:
 1. **secret-path / JSON-string bundle** (``nestedSeparator=":" Dapr`` mode) —
    ``DaprCredentialVault`` or any ``SecretStore`` whose ``get()`` returns a
    JSON-encoded string.  ``_fetch_bundle`` must parse it via
-   ``orjson.loads(raw)``.  This was previously exercised only by the SDR
+   ``msgspec.json.decode(raw)``.  This was previously exercised only by the SDR
    pipeline (``make-secrets.py`` + ``nestedSeparator=":" Dapr`` component),
    which has been removed.
 
@@ -23,7 +23,7 @@ tests fill the remaining gap without requiring a second Dapr sidecar.
 
 from __future__ import annotations
 
-import json
+import msgspec
 from typing import Any
 
 import pytest
@@ -50,7 +50,7 @@ class _JsonStringSecretStore:
     """
 
     def __init__(self, secrets: dict[str, dict[str, Any]]) -> None:
-        self._raw = {k: json.dumps(v) for k, v in secrets.items()}
+        self._raw = {k: msgspec.json.encode(v).decode() for k, v in secrets.items()}
 
     async def get(self, name: str) -> str:
         if name not in self._raw:
@@ -100,7 +100,7 @@ _PORT = 3306
 
 # Agent spec template matching the SDR pipeline's agent_json shape
 # (same as BaseSDRIntegrationTest.agent_spec_template in the SDK docs).
-_SECRET_PATH_SPEC = json.dumps({
+_SECRET_PATH_SPEC = msgspec.json.encode({
     "agent-name": "mysql-ci-agent",
     "secret-manager": "local",
     "secret-path": "mysql-credentials",
@@ -109,10 +109,10 @@ _SECRET_PATH_SPEC = json.dumps({
     "port": _PORT,
     "basic.username": "username",
     "basic.password": "password",
-})
+}).decode()
 
 # Agent spec for single-key mode — ref-keys are the env var / secret names.
-_SINGLE_KEY_SPEC = json.dumps({
+_SINGLE_KEY_SPEC = msgspec.json.encode({
     "agent-name": "mysql-ci-agent",
     "secret-manager": "local",
     "key-type": "single-key",
@@ -121,7 +121,7 @@ _SINGLE_KEY_SPEC = json.dumps({
     "port": _PORT,
     "basic.username": "SDR_MYSQL_USERNAME",
     "basic.password": "SDR_MYSQL_PASSWORD",
-})
+}).decode()
 
 
 # ---------------------------------------------------------------------------
@@ -130,7 +130,7 @@ _SINGLE_KEY_SPEC = json.dumps({
 
 
 class TestSecretPathJsonStringBundle:
-    """Exercises the orjson.loads(raw) branch in _fetch_bundle.
+    """Exercises the msgspec.json.decode(raw) branch in _fetch_bundle.
 
     This is the path exercised in production when Dapr's local.file
     secretstore is configured with nestedSeparator=":".
@@ -192,7 +192,7 @@ class TestSecretPathJsonStringBundle:
     async def test_non_object_json_in_bundle_raises(self) -> None:
         class _ArrayStore:
             async def get(self, name: str) -> str:
-                return json.dumps(["not", "a", "dict"])
+                return msgspec.json.encode(["not", "a", "dict"]).decode()
 
             async def get_optional(self, name: str) -> str | None:
                 return None

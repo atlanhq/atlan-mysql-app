@@ -24,7 +24,7 @@ Run tests with: uv run pytest tests/integration/ -v
 
 from __future__ import annotations
 
-import json
+import msgspec
 import os
 from collections.abc import Mapping
 from pathlib import Path
@@ -167,14 +167,14 @@ def integration_secrets(integration_source) -> Mapping[str, str]:
     """
     del integration_source
     return {
-        _TEST_CREDENTIAL_NAME: json.dumps({
+        _TEST_CREDENTIAL_NAME: msgspec.json.encode({
             "host": os.environ.get("MYSQL_HOST", "localhost"),
             "port": os.environ.get("MYSQL_PORT", "3306"),
             "authType": "basic",
             "credentialSource": "direct",
             "username": os.environ.get("MYSQL_USER", "root"),
             "password": os.environ.get("MYSQL_PASSWORD", ""),
-        })
+        }).decode()
     }
 
 

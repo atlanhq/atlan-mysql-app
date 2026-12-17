@@ -11,7 +11,7 @@ from functools import lru_cache
 from pathlib import Path
 from typing import Any, ClassVar
 
-import orjson
+import msgspec
 import pandas as pd
 from application_sdk.common.asset_serialization import entity_bytes
 from application_sdk.contracts.base import Output
@@ -364,7 +364,7 @@ class MySQLApp(SqlApp):
         # is written by ``transform_tables`` into ``transformed/table/``.
         # Passing ``"view"`` would point a failure at a path this app never
         # writes; unset just drops the location clause.
-        entity: dict[str, Any] = orjson.loads(entity_bytes(asset))
+        entity: dict[str, Any] = msgspec.json.decode(entity_bytes(asset))
         entity["defaultCatalogName"] = db_name
         entity["defaultSchemaName"] = schema_name
         return entity

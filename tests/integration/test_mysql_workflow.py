@@ -12,7 +12,7 @@ Run tests with: uv run pytest tests/integration/ -v
 
 from __future__ import annotations
 
-import json
+import msgspec
 import os
 import uuid
 from pathlib import Path
@@ -145,7 +145,7 @@ class TestMySQLExtraction:
             lines = transformed_file.read_text().strip().splitlines()
             assert len(lines) > 0, f"Empty transformed/{entity}/entities.json"
 
-            first = json.loads(lines[0])
+            first = msgspec.json.decode(lines[0])
             assert "typeName" in first, f"{entity} missing typeName"
             assert "attributes" in first, f"{entity} missing attributes"
             attrs = first["attributes"]
@@ -172,7 +172,7 @@ class TestMySQLExtraction:
             if not transformed_file.exists():
                 continue
             lines = transformed_file.read_text().strip().splitlines()
-            seen = {json.loads(line)["typeName"] for line in lines}
+            seen = {msgspec.json.decode(line)["typeName"] for line in lines}
             unexpected = seen - allowed
             assert not unexpected, (
                 f"{entity} has unexpected typeName values: {unexpected}"
