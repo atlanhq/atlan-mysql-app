@@ -4,21 +4,21 @@ requires-python = ">=3.11"
 resolution-markers = [
     "python_full_version >= '3.15' and platform_python_implementation != 'PyPy' and sys_platform == 'win32'",
     "python_full_version >= '3.15' and platform_python_implementation == 'PyPy' and sys_platform == 'win32'",
-    "python_full_version == '3.14.*' and sys_platform == 'win32'",
     "python_full_version >= '3.15' and platform_python_implementation != 'PyPy' and sys_platform == 'emscripten'",
     "python_full_version >= '3.15' and platform_python_implementation == 'PyPy' and sys_platform == 'emscripten'",
-    "python_full_version == '3.14.*' and sys_platform == 'emscripten'",
     "python_full_version >= '3.15' and platform_python_implementation != 'PyPy' and sys_platform != 'emscripten' and sys_platform != 'win32'",
     "python_full_version >= '3.15' and platform_python_implementation == 'PyPy' and sys_platform != 'emscripten' and sys_platform != 'win32'",
+    "python_full_version == '3.14.*' and sys_platform == 'win32'",
+    "python_full_version == '3.14.*' and sys_platform == 'emscripten'",
     "python_full_version == '3.14.*' and sys_platform != 'emscripten' and sys_platform != 'win32'",
     "python_full_version == '3.13.*' and sys_platform == 'win32'",
-    "python_full_version == '3.12.*' and sys_platform == 'win32'",
-    "python_full_version < '3.12' and sys_platform == 'win32'",
     "python_full_version == '3.13.*' and sys_platform == 'emscripten'",
-    "python_full_version == '3.12.*' and sys_platform == 'emscripten'",
-    "python_full_version < '3.12' and sys_platform == 'emscripten'",
     "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'win32'",
+    "python_full_version == '3.12.*' and sys_platform == 'win32'",
+    "python_full_version == '3.12.*' and sys_platform == 'emscripten'",
     "python_full_version == '3.12.*' and sys_platform != 'emscripten' and sys_platform != 'win32'",
+    "python_full_version < '3.12' and sys_platform == 'win32'",
+    "python_full_version < '3.12' and sys_platform == 'emscripten'",
     "python_full_version < '3.12' and sys_platform != 'emscripten' and sys_platform != 'win32'",
 ]
 
@@ -76,7 +76,7 @@ wheels = [
 
 [[package]]
 name = "atlan-application-sdk"
-version = "3.66.0"
+version = "3.67.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "anyio" },
@@ -85,11 +85,13 @@ dependencies = [
     { name = "azure-identity" },
     { name = "boto3" },
     { name = "certifi" },
+    { name = "cryptography" },
     { name = "fastapi" },
     { name = "google-auth" },
     { name = "httpx" },
     { name = "httpx-retries" },
     { name = "loguru" },
+    { name = "msgspec" },
     { name = "obstore" },
     { name = "opentelemetry-api" },
     { name = "opentelemetry-exporter-otlp-proto-grpc" },
@@ -112,9 +114,9 @@ dependencies = [
     { name = "urllib3" },
     { name = "uvicorn", extra = ["standard"] },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/e4/8d/7445ffdbe13b25ce95837bc26cfb4a1a7dfccfe37748db942bbb682afaa5/atlan_application_sdk-3.66.0.tar.gz", hash = "sha256:cbc9493e288e2ab24487e5a9687ef31e8439f8cd0f63f4c9389e41e15518f1b5", size = 14002216, upload-time = "2026-12-16T10:35:58.71Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/2d/d8/069b4e696cbb16068059f5bb73679a550bcde7f0e8a03596a85f3c26c916/atlan_application_sdk-3.67.0.tar.gz", hash = "sha256:a48d8de886e7ba33995f266c2be0f02ab375e5eb3b6d14e78f5a489adaadc197", size = 14130099, upload-time = "2026-12-18T17:30:39.019Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/3f/6c/f8c560f714e9417791ff34144297a4b4da39e72693c39b3505b3d3cbb24b/atlan_application_sdk-3.66.0-py3-none-any.whl", hash = "sha256:d2ec663d0fcbeca67d32bf9ff36432e48bdaa62fe8c2786ca19e5088c58d173d", size = 2105905, upload-time = "2026-12-16T10:35:55.832Z" },
+    { url = "https://files.pythonhosted.org/packages/db/90/2b27f3ba9bf2a8a3f05f719f20f990c91aa11d5b92b8177045c5bf082ed5/atlan_application_sdk-3.67.0-py3-none-any.whl", hash = "sha256:44800cf575031a8c4243daff11bf125fdb914310196f14f80e538ca54d4927c9", size = 2118489, upload-time = "2026-12-18T17:30:36.985Z" },
 ]
 
 [package.optional-dependencies]
@@ -138,37 +140,39 @@ workflows = [
 
 [[package]]
 name = "atlan-application-sdk-api"
-version = "3.66.0"
+version = "3.67.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "anyio" },
     { name = "certifi" },
     { name = "fastapi" },
     { name = "httpx" },
+    { name = "msgspec" },
     { name = "opentelemetry-api" },
     { name = "orjson" },
     { name = "pydantic" },
     { name = "python-multipart" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/1e/13/0a83311c04252b879c366417a9db643e94136a7f672139fde170053c8ac3/atlan_application_sdk_api-3.66.0.tar.gz", hash = "sha256:4a4b3a48f895a3200b9ac398c3a2f5aad773b603e741d52139d5c65e47dbd7b4", size = 523331, upload-time = "2026-12-16T10:35:49.411Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d2/5b/5c183b7d6eddb72762066ed799b40cb31f42de7a59171809d695515a1f7e/atlan_application_sdk_api-3.67.0.tar.gz", hash = "sha256:11fb50adeae9d38cda00b38a8c9ce2d84b418abaeff1bcbcff7a01e50924d1e7", size = 525267, upload-time = "2026-12-18T17:30:30.178Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/d4/19/ec978b8f673e946d3a2aba5d74bd986af522fc6ea5b610defdd27fcc5ed2/atlan_application_sdk_api-3.66.0-py3-none-any.whl", hash = "sha256:085e46c4707e4a39fe990a6a017b027eb4138b71d04c3601bf7110a9a6401639", size = 587450, upload-time = "2026-12-16T10:35:48.019Z" },
+    { url = "https://files.pythonhosted.org/packages/2e/ea/ec2d507bc34173b00ffcfee9a4f68f7f484338d9608496c0923ac6e7c29e/atlan_application_sdk_api-3.67.0-py3-none-any.whl", hash = "sha256:1776468314682f57cca0b763bf6e62602607b3bea211278344818dcf4c3f46c7", size = 589793, upload-time = "2026-12-18T17:30:28.944Z" },
 ]
 
 [[package]]
 name = "atlan-application-sdk-conformance"
-version = "0.67.0"
+version = "0.68.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "jinja2" },
     { name = "jsonschema" },
+    { name = "msgspec" },
     { name = "packaging" },
     { name = "pydantic" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/7f/35/aeff053751a84eb66a4b403440ad70c438e0f784175bbb5deb4e96a832ac/atlan_application_sdk_conformance-0.67.0.tar.gz", hash = "sha256:9870667e84e71ca4243cb85ccabdf96ad02ac7a163f2dcda4ef8a01737ac2edd", size = 2763468, upload-time = "2026-12-13T17:35:28.852Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c8/68/b438ab4e7b547ba6b6e4e9cb38275b20204fd7352a2ff262756325c711a4/atlan_application_sdk_conformance-0.68.0.tar.gz", hash = "sha256:5c2e59119ac5457c2d21060b1225731c85b5d17a8b8bccf8fdfb8998debdaf73", size = 2817038, upload-time = "2026-12-18T17:31:31.99Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/16/c7/bd2dbdb099ce7ef0677dabf3b05b2e12ead0a9b786f5739021e65fe1fbf1/atlan_application_sdk_conformance-0.67.0-py3-none-any.whl", hash = "sha256:d78e3d65eabb1134623069f5cb064310c293a8c06a04c089bf3b73a76cb3e200", size = 2575797, upload-time = "2026-12-13T17:35:27.468Z" },
+    { url = "https://files.pythonhosted.org/packages/33/46/5a17bb998d84c69bc0962aba5d55f59480e11e5c3fa5dd04a0e53940312d/atlan_application_sdk_conformance-0.68.0-py3-none-any.whl", hash = "sha256:448db08ca7697213c6db73f0545c23f69c866a779571227952abb2a20c68c0d1", size = 2621192, upload-time = "2026-12-18T17:31:30.452Z" },
 ]
 
 [[package]]
@@ -1700,18 +1704,18 @@ source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
     "python_full_version >= '3.15' and platform_python_implementation != 'PyPy' and sys_platform == 'win32'",
     "python_full_version >= '3.15' and platform_python_implementation == 'PyPy' and sys_platform == 'win32'",
-    "python_full_version == '3.14.*' and sys_platform == 'win32'",
     "python_full_version >= '3.15' and platform_python_implementation != 'PyPy' and sys_platform == 'emscripten'",
     "python_full_version >= '3.15' and platform_python_implementation == 'PyPy' and sys_platform == 'emscripten'",
-    "python_full_version == '3.14.*' and sys_platform == 'emscripten'",
     "python_full_version >= '3.15' and platform_python_implementation != 'PyPy' and sys_platform != 'emscripten' and sys_platform != 'win32'",
     "python_full_version >= '3.15' and platform_python_implementation == 'PyPy' and sys_platform != 'emscripten' and sys_platform != 'win32'",
+    "python_full_version == '3.14.*' and sys_platform == 'win32'",
+    "python_full_version == '3.14.*' and sys_platform == 'emscripten'",
     "python_full_version == '3.14.*' and sys_platform != 'emscripten' and sys_platform != 'win32'",
     "python_full_version == '3.13.*' and sys_platform == 'win32'",
-    "python_full_version == '3.12.*' and sys_platform == 'win32'",
     "python_full_version == '3.13.*' and sys_platform == 'emscripten'",
-    "python_full_version == '3.12.*' and sys_platform == 'emscripten'",
     "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'win32'",
+    "python_full_version == '3.12.*' and sys_platform == 'win32'",
+    "python_full_version == '3.12.*' and sys_platform == 'emscripten'",
     "python_full_version == '3.12.*' and sys_platform != 'emscripten' and sys_platform != 'win32'",
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/4e/3a/8770c288c47f0b5c2a786d3c20e79f66fd245f2d42cd232d7cd5e00e83e5/numpy-2.5.5.tar.gz", hash = "sha256:5cddc243c75114ba845f01b1f87aca1572dbf7b6c2d88636ed3e1d2bccd7f1bf", size = 20873892, upload-time = "2026-11-15T21:32:28.607Z" }
@@ -2296,7 +2300,7 @@ wheels = [
 
 [[package]]
 name = "pyatlan"
-version = "11.11.0"
+version = "11.11.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "authlib" },
@@ -2312,9 +2316,9 @@ dependencies = [
     { name = "pyyaml" },
     { name = "tenacity" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/a3/ab/d5738af5a5a3bd7087204b9da58fac56484857c701b6d24f84e1d009854f/pyatlan-11.11.0.tar.gz", hash = "sha256:a47d84bb68850c185fdd3b62f2d291a8543dc069ea25edf0f126a0d14b263f04", size = 4340927, upload-time = "2026-12-16T08:08:10.338Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/cb/25/45ce3bea929e9d697b7bcf9737483098841a51e5d992a3e44c457c674039/pyatlan-11.11.1.tar.gz", hash = "sha256:7e55bafb2fa9ea51a326ff5b33b8e8afc7b524e012e6db9d766aed9cbe76ae20", size = 4341254, upload-time = "2026-12-17T10:56:07.042Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/8d/14/9a0842a7f14825c97a2cd38a9024957874c3641634047c3d74899f61f282/pyatlan-11.11.0-py3-none-any.whl", hash = "sha256:3d442ba5703b3ad8b2bd6e3965b010a3faab5c78b66ff2f6fec0c53672b97713", size = 6328030, upload-time = "2026-12-16T08:08:08.419Z" },
+    { url = "https://files.pythonhosted.org/packages/d8/aa/eccbd366ebb359d93c4a42007bee7540e1f028ae988b9dc7edd7d7d1fe45/pyatlan-11.11.1-py3-none-any.whl", hash = "sha256:cec417657f438821ce4fd13e1f3d4c79a13a60939ce865907c0739d8b4db792f", size = 6328162, upload-time = "2026-12-17T10:56:05.039Z" },
 ]
 
 [[package]]
