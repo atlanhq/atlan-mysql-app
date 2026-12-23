@@ -43,9 +43,9 @@
           "sql_key": "attributes.definition",
           "catalog_key": "attributes.databaseName",
           "schema_key": "attributes.schemaName",
-          "timestamp_key": "",
+          "timestamp_key": "START_TIME",
           "mine_output_type": "json",
-          "parsing_mode": "competitive",
+          "parsing_mode": "fallback",
           "vendor_name": "mysql",
           "app_name": "query-intelligence"
         }
