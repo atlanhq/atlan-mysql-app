@@ -1,5 +1,14 @@
 # Changelog
 
+## v2.4.13 (December 24, 2026)
+
+Full Changelog: https://github.com/atlanhq/atlan-mysql-app/compare/v2.4.12...v2.4.13
+
+### Chores
+
+- drop the unused QI and lineage node args [FND-6562] (#1143) (by @vaibhavatlan in [71f4726](https://github.com/atlanhq/atlan-mysql-app/commit/71f4726))
+
+
 ## v2.4.12 (December 23, 2026)
 
 Full Changelog: https://github.com/atlanhq/atlan-mysql-app/compare/v2.4.11...v2.4.12

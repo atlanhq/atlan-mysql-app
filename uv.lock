@@ -178,7 +178,7 @@ wheels = [
 
 [[package]]
 name = "atlan-mysql-app"
-version = "2.4.12"
+version = "2.4.13"
 source = { editable = "." }
 dependencies = [
     { name = "aiomysql" },
