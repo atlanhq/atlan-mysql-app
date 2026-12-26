@@ -183,6 +183,7 @@ pipeline {
     connectorName = "mysql"
     sqlUnquotedCase = "lower"
     ignoreAllCase = false
+    extraArgs { ["run_role"] = "crawler" }
     dependsOn = null
     dependsOnCondition = new DependencyCondition {
       andConditions {
