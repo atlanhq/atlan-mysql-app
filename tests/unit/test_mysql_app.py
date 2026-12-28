@@ -2,6 +2,9 @@
 
 from __future__ import annotations
 
+import json
+from pathlib import Path
+
 import pytest
 
 from pyatlan_v9.model.assets import Column, Database, Procedure, Schema, Table
@@ -931,3 +934,10 @@ class TestMapperReturnShape:
             wire(asset, connection_name="my-conn")["attributes"]["connectionName"]
             == "my-conn"
         )
+
+
+def test_manifest_lineage_node_sends_crawler_role():
+    root = Path(__file__).resolve().parents[2]
+    manifest = json.loads((root / "app/generated/manifest.json").read_text())
+
+    assert manifest["dag"]["lineage-app"]["inputs"]["args"]["run_role"] == "crawler"
