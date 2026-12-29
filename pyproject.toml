@@ -44,16 +44,9 @@ test = [
 ]
 
 [tool.poe.tasks]
-# Regenerate atlan.yaml, app.yaml and app/generated/ from contract/app.pkl.
-# The standard task from the SDK's docs/guides/pkl-contracts.md: the same pkl,
-# eval and ruff the generated-freshness check runs. Keep it as is.
-generate.shell = """
-  set -e
-  PKL="$(python -m application_sdk.dev.pkl path)"
-  "$PKL" eval --project-dir contract -m . contract/app.pkl
-  uvx ruff==0.17.8 check --fix --quiet --force-exclude app/generated
-  uvx ruff==0.17.8 format --force-exclude app/generated
-"""
+# Regenerate atlan.yaml, app.yaml and app/generated/ from contract/app.pkl. The
+# SDK runs the pkl and ruff versions it pins, so no version belongs here.
+generate = "python -m application_sdk.dev.pkl generate"
 
 # Dapr and Temporal service tasks
 # Note: --dapr-http-max-request-size was removed in Dapr CLI v1.13+
