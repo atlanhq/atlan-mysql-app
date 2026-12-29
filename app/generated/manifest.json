@@ -43,9 +43,7 @@
           "sql_key": "attributes.definition",
           "catalog_key": "attributes.databaseName",
           "schema_key": "attributes.schemaName",
-          "timestamp_key": "START_TIME",
           "mine_output_type": "json",
-          "parsing_mode": "fallback",
           "vendor_name": "mysql",
           "app_name": "query-intelligence"
         }
@@ -75,7 +73,6 @@
           "input_path": "",
           "parsed_views_path": "$.extract.outputs.view_lineage_output_prefix",
           "lineage_output_path": "$.extract.outputs.lineage_stage_prefix",
-          "cache_path": "connection-cache",
           "file_type": "json",
           "run_role": "crawler",
           "app_name": "lineage"

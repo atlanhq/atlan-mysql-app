@@ -3,25 +3,25 @@ revision = 5
 requires-python = ">=3.11"
 resolution-markers = [
     "python_full_version >= '3.15' and platform_python_implementation != 'PyPy' and sys_platform == 'win32'",
-    "python_full_version == '3.14.*' and platform_python_implementation != 'PyPy' and sys_platform == 'win32'",
     "python_full_version >= '3.15' and platform_python_implementation == 'PyPy' and sys_platform == 'win32'",
-    "python_full_version == '3.14.*' and platform_python_implementation == 'PyPy' and sys_platform == 'win32'",
     "python_full_version >= '3.15' and platform_python_implementation != 'PyPy' and sys_platform == 'emscripten'",
-    "python_full_version == '3.14.*' and platform_python_implementation != 'PyPy' and sys_platform == 'emscripten'",
     "python_full_version >= '3.15' and platform_python_implementation == 'PyPy' and sys_platform == 'emscripten'",
-    "python_full_version == '3.14.*' and platform_python_implementation == 'PyPy' and sys_platform == 'emscripten'",
     "python_full_version >= '3.15' and platform_python_implementation != 'PyPy' and sys_platform != 'emscripten' and sys_platform != 'win32'",
-    "python_full_version == '3.14.*' and platform_python_implementation != 'PyPy' and sys_platform != 'emscripten' and sys_platform != 'win32'",
     "python_full_version >= '3.15' and platform_python_implementation == 'PyPy' and sys_platform != 'emscripten' and sys_platform != 'win32'",
+    "python_full_version == '3.14.*' and platform_python_implementation != 'PyPy' and sys_platform == 'win32'",
+    "python_full_version == '3.14.*' and platform_python_implementation == 'PyPy' and sys_platform == 'win32'",
+    "python_full_version == '3.14.*' and platform_python_implementation != 'PyPy' and sys_platform == 'emscripten'",
+    "python_full_version == '3.14.*' and platform_python_implementation == 'PyPy' and sys_platform == 'emscripten'",
+    "python_full_version == '3.14.*' and platform_python_implementation != 'PyPy' and sys_platform != 'emscripten' and sys_platform != 'win32'",
     "python_full_version == '3.14.*' and platform_python_implementation == 'PyPy' and sys_platform != 'emscripten' and sys_platform != 'win32'",
     "python_full_version == '3.13.*' and sys_platform == 'win32'",
-    "python_full_version == '3.12.*' and sys_platform == 'win32'",
-    "python_full_version < '3.12' and sys_platform == 'win32'",
     "python_full_version == '3.13.*' and sys_platform == 'emscripten'",
-    "python_full_version == '3.12.*' and sys_platform == 'emscripten'",
-    "python_full_version < '3.12' and sys_platform == 'emscripten'",
     "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'win32'",
+    "python_full_version == '3.12.*' and sys_platform == 'win32'",
+    "python_full_version == '3.12.*' and sys_platform == 'emscripten'",
     "python_full_version == '3.12.*' and sys_platform != 'emscripten' and sys_platform != 'win32'",
+    "python_full_version < '3.12' and sys_platform == 'win32'",
+    "python_full_version < '3.12' and sys_platform == 'emscripten'",
     "python_full_version < '3.12' and sys_platform != 'emscripten' and sys_platform != 'win32'",
 ]
 
@@ -79,7 +79,7 @@ wheels = [
 
 [[package]]
 name = "atlan-application-sdk"
-version = "3.68.0"
+version = "3.68.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "anyio" },
@@ -117,9 +117,9 @@ dependencies = [
     { name = "urllib3" },
     { name = "uvicorn", extra = ["standard"] },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/60/2b/c89b606cd7360060f22edc272012bc8f7c1035502a13d530c09c57fbf2e9/atlan_application_sdk-3.68.0.tar.gz", hash = "sha256:7e68157618bdb3e0f0e616f86f256be683a46478f4afca07790ea5dc62eca6d7", size = 14161366, upload-time = "2026-12-22T15:13:15.968Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ce/99/35befcb378badde5cbdf8e94baad53ab03f9e3500a69deab6c8c78c529a5/atlan_application_sdk-3.68.1.tar.gz", hash = "sha256:262e03a5c2ee3457687b4d36e243d3ccfd31dc1b1db18e831cf1e905e88cc28a", size = 14197140, upload-time = "2026-12-29T10:35:32.535Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/c1/b7/9d9851b0eec6c1eb6357ea2032b23ff962f39a475a2d2f2a60e0b8f4790d/atlan_application_sdk-3.68.0-py3-none-any.whl", hash = "sha256:10e30a05c907c02a62eb1bbc2576e2e217f1df53fed5559ff1469d5317ec5538", size = 2122538, upload-time = "2026-12-22T15:13:13.09Z" },
+    { url = "https://files.pythonhosted.org/packages/12/fb/1d3f9146857bfe0e3a74c09f7826b9519261abd5cbe7922bc234f812c0d0/atlan_application_sdk-3.68.1-py3-none-any.whl", hash = "sha256:cd0582064d779eec661db2f21cbd0fe98a56e146c272797853092dc8c0721a39", size = 2125483, upload-time = "2026-12-29T10:35:30.469Z" },
 ]
 
 [package.optional-dependencies]
@@ -142,7 +142,7 @@ workflows = [
 
 [[package]]
 name = "atlan-application-sdk-api"
-version = "3.68.0"
+version = "3.68.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "anyio" },
@@ -155,14 +155,14 @@ dependencies = [
     { name = "python-multipart" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/05/95/c6c58604f682a7f8ae77b911ab04647ef8ba4b7b0b8f42df38c8e088ae88/atlan_application_sdk_api-3.68.0.tar.gz", hash = "sha256:65a35c4302a9901865bb39698882424c07d1524c420b785855072dd4a32a62c1", size = 526510, upload-time = "2026-12-22T15:13:05.877Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/1f/f2/93a701d8137158dea3e1856684c1d87e6928d10d0215ade9c297fd8349be/atlan_application_sdk_api-3.68.1.tar.gz", hash = "sha256:276526fe86668f6271c58642e0b2411bac7a84378dd0cbfef05dfc4daf79611f", size = 526882, upload-time = "2026-12-29T10:35:24.588Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/9f/14/2c8b0ede2669568b9ddf11227f4d2192a2b7aa59ef92d1d9adbcb150610a/atlan_application_sdk_api-3.68.0-py3-none-any.whl", hash = "sha256:e1a945a849de646ff0addf5aacee06b7d320f638fd547a9a4e3eaabdf8f20ca0", size = 591008, upload-time = "2026-12-22T15:13:04.222Z" },
+    { url = "https://files.pythonhosted.org/packages/00/0b/a8759c0986793e69382d0f835f44a76e0f5f6afa8471c251332603c20c5d/atlan_application_sdk_api-3.68.1-py3-none-any.whl", hash = "sha256:402ab69e19f833bdb4a84db331fefafda0c31e5ebdd2480f852113ec457e330f", size = 591403, upload-time = "2026-12-29T10:35:23.224Z" },
 ]
 
 [[package]]
 name = "atlan-application-sdk-conformance"
-version = "0.69.0"
+version = "0.70.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "jinja2" },
@@ -171,9 +171,9 @@ dependencies = [
     { name = "packaging" },
     { name = "pydantic" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/d6/fa/98c1affc43b0cdb12ce9cddd397768b3de2d2982077ba54dbd13bccb6a15/atlan_application_sdk_conformance-0.69.0.tar.gz", hash = "sha256:7152dc1c1536b264ef0a57ebd2c128473c6e0f3675671916f3691924395894a7", size = 2828671, upload-time = "2026-12-22T15:24:43.114Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/cb/c0/dfe24231a08301c1a5529334eb398b696c985938037847b499b0d5b70dd1/atlan_application_sdk_conformance-0.70.0.tar.gz", hash = "sha256:dbb7e6c270cee08e217b0c285080be100c196fbf3a39961684a14d1a3cfdcba5", size = 2841334, upload-time = "2026-12-29T10:36:51.768Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ce/07/0b75fed82dbcdbf79f7a6d41a6104da953b6664b531853576cbb937f79de/atlan_application_sdk_conformance-0.69.0-py3-none-any.whl", hash = "sha256:c5ec234babd619ac9df73905432c233d08f2e29b2f18f69465036a691125c2c0", size = 2631670, upload-time = "2026-12-22T15:24:41.678Z" },
+    { url = "https://files.pythonhosted.org/packages/5a/f5/abcb8607eed4a153a299856475a69ea01b2dbeb76fb598dc81a6e40f5506/atlan_application_sdk_conformance-0.70.0-py3-none-any.whl", hash = "sha256:981966059289d9cdd77f17ef613678e94ac8cde46cb2b27043a5772c30229fd4", size = 2645763, upload-time = "2026-12-29T10:36:50.399Z" },
 ]
 
 [[package]]
@@ -1652,22 +1652,22 @@ version = "2.5.5"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
     "python_full_version >= '3.15' and platform_python_implementation != 'PyPy' and sys_platform == 'win32'",
-    "python_full_version == '3.14.*' and platform_python_implementation != 'PyPy' and sys_platform == 'win32'",
     "python_full_version >= '3.15' and platform_python_implementation == 'PyPy' and sys_platform == 'win32'",
-    "python_full_version == '3.14.*' and platform_python_implementation == 'PyPy' and sys_platform == 'win32'",
     "python_full_version >= '3.15' and platform_python_implementation != 'PyPy' and sys_platform == 'emscripten'",
-    "python_full_version == '3.14.*' and platform_python_implementation != 'PyPy' and sys_platform == 'emscripten'",
     "python_full_version >= '3.15' and platform_python_implementation == 'PyPy' and sys_platform == 'emscripten'",
-    "python_full_version == '3.14.*' and platform_python_implementation == 'PyPy' and sys_platform == 'emscripten'",
     "python_full_version >= '3.15' and platform_python_implementation != 'PyPy' and sys_platform != 'emscripten' and sys_platform != 'win32'",
-    "python_full_version == '3.14.*' and platform_python_implementation != 'PyPy' and sys_platform != 'emscripten' and sys_platform != 'win32'",
     "python_full_version >= '3.15' and platform_python_implementation == 'PyPy' and sys_platform != 'emscripten' and sys_platform != 'win32'",
+    "python_full_version == '3.14.*' and platform_python_implementation != 'PyPy' and sys_platform == 'win32'",
+    "python_full_version == '3.14.*' and platform_python_implementation == 'PyPy' and sys_platform == 'win32'",
+    "python_full_version == '3.14.*' and platform_python_implementation != 'PyPy' and sys_platform == 'emscripten'",
+    "python_full_version == '3.14.*' and platform_python_implementation == 'PyPy' and sys_platform == 'emscripten'",
+    "python_full_version == '3.14.*' and platform_python_implementation != 'PyPy' and sys_platform != 'emscripten' and sys_platform != 'win32'",
     "python_full_version == '3.14.*' and platform_python_implementation == 'PyPy' and sys_platform != 'emscripten' and sys_platform != 'win32'",
     "python_full_version == '3.13.*' and sys_platform == 'win32'",
-    "python_full_version == '3.12.*' and sys_platform == 'win32'",
     "python_full_version == '3.13.*' and sys_platform == 'emscripten'",
-    "python_full_version == '3.12.*' and sys_platform == 'emscripten'",
     "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'win32'",
+    "python_full_version == '3.12.*' and sys_platform == 'win32'",
+    "python_full_version == '3.12.*' and sys_platform == 'emscripten'",
     "python_full_version == '3.12.*' and sys_platform != 'emscripten' and sys_platform != 'win32'",
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/4e/3a/8770c288c47f0b5c2a786d3c20e79f66fd245f2d42cd232d7cd5e00e83e5/numpy-2.5.5.tar.gz", hash = "sha256:5cddc243c75114ba845f01b1f87aca1572dbf7b6c2d88636ed3e1d2bccd7f1bf", size = 20873892, upload-time = "2026-11-15T21:32:28.607Z" }
@@ -2505,11 +2505,11 @@ wheels = [
 
 [[package]]
 name = "python-dotenv"
-version = "1.2.4"
+version = "1.2.5"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/74/26/2fbeedb218a787a5eea551c7532cac4e009f83d689dd2faa0d0353473f86/python_dotenv-1.2.4.tar.gz", hash = "sha256:f0d53e69935a851c0dcc78f3ab7aaccd8cabef0b92382b576b824212902873c0", size = 60824, upload-time = "2026-10-01T05:36:10Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/82/6c/4ad2b1fd498588b670e69dede1e18e9e12674789105b7bf0e373abbd06f2/python_dotenv-1.2.5.tar.gz", hash = "sha256:1167a9181eac99aaee333b23145ef2c9c4f616bb079738aa7f4ccd2bbcaac245", size = 73214, upload-time = "2026-12-26T03:55:13.294Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/60/d1/38f3a3405989a89ac18390803e70c6ad7c7760da4f9b83cbeca0c44a0c72/python_dotenv-1.2.4-py3-none-any.whl", hash = "sha256:42269a8a5b3fd54ffa6f3d84b18abed50064717576b4ecf03dc4a55d8aa04fdc", size = 23266, upload-time = "2026-10-01T05:36:08.633Z" },
+    { url = "https://files.pythonhosted.org/packages/d8/a4/fcf237989bf55cbec89815d0520bc804748ff216537b905b8bc1efa902b6/python_dotenv-1.2.5-py3-none-any.whl", hash = "sha256:073c49d7fb901a4825ab4a42bb8c4b18e1a13b7b920344888a6f40dc1f9ae300", size = 25450, upload-time = "2026-12-26T03:55:11.797Z" },
 ]
 
 [[package]]
@@ -2853,22 +2853,22 @@ version = "2026.12.2"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
     "python_full_version >= '3.15' and platform_python_implementation != 'PyPy' and sys_platform == 'win32'",
-    "python_full_version == '3.14.*' and platform_python_implementation != 'PyPy' and sys_platform == 'win32'",
     "python_full_version >= '3.15' and platform_python_implementation == 'PyPy' and sys_platform == 'win32'",
-    "python_full_version == '3.14.*' and platform_python_implementation == 'PyPy' and sys_platform == 'win32'",
     "python_full_version >= '3.15' and platform_python_implementation != 'PyPy' and sys_platform == 'emscripten'",
-    "python_full_version == '3.14.*' and platform_python_implementation != 'PyPy' and sys_platform == 'emscripten'",
     "python_full_version >= '3.15' and platform_python_implementation == 'PyPy' and sys_platform == 'emscripten'",
-    "python_full_version == '3.14.*' and platform_python_implementation == 'PyPy' and sys_platform == 'emscripten'",
     "python_full_version >= '3.15' and platform_python_implementation != 'PyPy' and sys_platform != 'emscripten' and sys_platform != 'win32'",
-    "python_full_version == '3.14.*' and platform_python_implementation != 'PyPy' and sys_platform != 'emscripten' and sys_platform != 'win32'",
     "python_full_version >= '3.15' and platform_python_implementation == 'PyPy' and sys_platform != 'emscripten' and sys_platform != 'win32'",
+    "python_full_version == '3.14.*' and platform_python_implementation != 'PyPy' and sys_platform == 'win32'",
+    "python_full_version == '3.14.*' and platform_python_implementation == 'PyPy' and sys_platform == 'win32'",
+    "python_full_version == '3.14.*' and platform_python_implementation != 'PyPy' and sys_platform == 'emscripten'",
+    "python_full_version == '3.14.*' and platform_python_implementation == 'PyPy' and sys_platform == 'emscripten'",
+    "python_full_version == '3.14.*' and platform_python_implementation != 'PyPy' and sys_platform != 'emscripten' and sys_platform != 'win32'",
     "python_full_version == '3.14.*' and platform_python_implementation == 'PyPy' and sys_platform != 'emscripten' and sys_platform != 'win32'",
     "python_full_version == '3.13.*' and sys_platform == 'win32'",
-    "python_full_version == '3.12.*' and sys_platform == 'win32'",
     "python_full_version == '3.13.*' and sys_platform == 'emscripten'",
-    "python_full_version == '3.12.*' and sys_platform == 'emscripten'",
     "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'win32'",
+    "python_full_version == '3.12.*' and sys_platform == 'win32'",
+    "python_full_version == '3.12.*' and sys_platform == 'emscripten'",
     "python_full_version == '3.12.*' and sys_platform != 'emscripten' and sys_platform != 'win32'",
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/df/04/a77c9b884034402146cfca306ee4d350f2d42551f21a4b8a31a51755f740/rpds_py-2026.12.2.tar.gz", hash = "sha256:25ef24f80492d603a231817ccbbb31c89807cc871b4cc092f326eb16d2682f81", size = 75924, upload-time = "2026-12-24T20:38:42.023Z" }
