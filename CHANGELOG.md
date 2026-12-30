@@ -1,5 +1,19 @@
 # Changelog
 
+## v2.4.13 (December 30, 2026)
+
+Full Changelog: https://github.com/atlanhq/atlan-mysql-app/compare/v2.4.12...v2.4.13
+
+### Chores
+
+- drop the unused QI and lineage node args [FND-6562] (#1143) (by @vaibhavatlan in [71f4726](https://github.com/atlanhq/atlan-mysql-app/commit/71f4726))
+- lock file maintenance (#1146) (by @atlan-app-fleet[bot] in [fb7a996](https://github.com/atlanhq/atlan-mysql-app/commit/fb7a996))
+- send run_role from the crawler (SYSAPPS-1389) (#1145) (by @mitshah-atlan in [0dbda8f](https://github.com/atlanhq/atlan-mysql-app/commit/0dbda8f))
+- lock file maintenance (#1147) (by @atlan-app-fleet[bot] in [5987ce2](https://github.com/atlanhq/atlan-mysql-app/commit/5987ce2))
+- update atlan framework dependencies (#1150) (by @atlan-app-fleet[bot] in [40e214c](https://github.com/atlanhq/atlan-mysql-app/commit/40e214c))
+- lock file maintenance (#1151) (by @atlan-app-fleet[bot] in [200d280](https://github.com/atlanhq/atlan-mysql-app/commit/200d280))
+
+
 ## v2.4.12 (December 23, 2026)
 
 Full Changelog: https://github.com/atlanhq/atlan-mysql-app/compare/v2.4.11...v2.4.12
