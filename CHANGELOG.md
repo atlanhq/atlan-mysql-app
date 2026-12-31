@@ -1,5 +1,14 @@
 # Changelog
 
+## v2.4.14 (December 31, 2026)
+
+Full Changelog: https://github.com/atlanhq/atlan-mysql-app/compare/v2.4.13...v2.4.14
+
+### Chores
+
+- lock file maintenance (#1152) (by @atlan-app-fleet[bot] in [3c6d8ba](https://github.com/atlanhq/atlan-mysql-app/commit/3c6d8ba))
+
+
 ## v2.4.13 (December 30, 2026)
 
 Full Changelog: https://github.com/atlanhq/atlan-mysql-app/compare/v2.4.12...v2.4.13
