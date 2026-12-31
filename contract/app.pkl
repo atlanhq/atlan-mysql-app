@@ -281,6 +281,7 @@ uiConfig = new UIConfig {
           credType = "atlan-connectors-mysql"
         }
         ["agent-json"] = new AgentSelector {
+          allowTestAuthentication = true
           title = ""
           placeholderText = "Agent JSON"
           agentConfigEntries = agentConfig
@@ -308,20 +309,6 @@ uiConfig = new UIConfig {
           default = "{}"
           width = 4
           additionalProperties = new Dynamic { type = "array" }
-          conditions {
-            new Condition {
-              property = "extraction-method"
-              value = "agent"
-              overrideUi = new Widget {
-                widget = "input"
-                label = "Include Filter"
-                feedback = true
-                help = "Only selected databases and schemas will be extracted. Use the syntax shown in placeholder. Defaults to empty string. Syntax: {\"^db$\": [\"^schema$\"]}"
-                placeholder = "{\"^db$\": [\"^schema$\"]}"
-                grid = 4
-              }
-            }
-          }
         }
         ["exclude-filter"] = new ConditionalInput {
           title = "Exclude Metadata"
@@ -334,20 +321,6 @@ uiConfig = new UIConfig {
           default = "{}"
           width = 4
           additionalProperties = new Dynamic { type = "array" }
-          conditions {
-            new Condition {
-              property = "extraction-method"
-              value = "agent"
-              overrideUi = new Widget {
-                widget = "input"
-                label = "Exclude Filter"
-                feedback = true
-                help = "Selected databases and schemas will not be extracted. Use the syntax shown in placeholder. Defaults to empty string. Syntax: {\"^db$\": [\"^schema$\"]}"
-                placeholder = "{\"^db$\": [\"^schema$\"]}"
-                grid = 4
-              }
-            }
-          }
         }
         ["exclude-table-regex"] = new TextInput {
           title = "Exclude regex for tables & views"
@@ -355,29 +328,10 @@ uiConfig = new UIConfig {
           placeholderText = ".*_TMP|.*_TEMP|TMP:*|TEMP:*"
           width = 8
         }
-        ["preflight-check"] = new ConditionalInput {
+        ["preflight-check"] = new SageV2 {
           title = ""
-          baseWidgetType = "sageV2"
-          conditions {
-            new Condition {
-              property = "extraction-method"
-              value = "direct"
-              overrideUi = new Widget {
-                widget = "sageV2"
-                `hidden` = false
-                config = new Listing<Dynamic> {
-                  new Dynamic { id = 1; name = "preflightCheck"; title = "MySQL instance preflight check"; loaderText = "Checking MySQL instance accessibility and permissions" }
-                }
-              }
-            }
-            new Condition {
-              property = "extraction-method"
-              value = "agent"
-              overrideUi = new Widget {
-                widget = "sageV2"
-                `hidden` = true
-              }
-            }
+          checks {
+            new Dynamic { id = 1; name = "preflightCheck"; title = "MySQL instance preflight check"; loaderText = "Checking MySQL instance accessibility and permissions" }
           }
         }
       }
@@ -390,7 +344,7 @@ uiConfig = new UIConfig {
     }
     new UIRule {
       whenInputs { ["extraction-method"] = "agent" }
-      required { "agent-json"; "include-filter"; "exclude-filter" }
+      required { "agent-json"; "include-filter"; "exclude-filter"; "preflight-check" }
     }
   }
 }
